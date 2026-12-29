@@ -1,0 +1,16 @@
+name: home_assistant
+
+volumes:
+  home_asistant_config:
+
+services:
+  homeassistant:
+    container_name: homeassistant
+    image: "ghcr.io/home-assistant/home-assistant:stable"
+    environment:
+      - TZ=Australia/Perth
+    volumes:
+      - home_asistant_config:/config
+    restart: unless-stopped
+    privileged: true
+    network_mode: host
