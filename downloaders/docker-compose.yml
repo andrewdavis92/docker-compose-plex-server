@@ -35,7 +35,6 @@ services:
     volumes:
       - qbittorrent_config:/config
       - downloads:/downloads
-    # network_mode: "service:gluetun"
     ports:
       - 8085:8085
       - 57476:57476
