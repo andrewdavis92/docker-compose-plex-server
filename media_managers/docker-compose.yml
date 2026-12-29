@@ -92,8 +92,8 @@ services:
     container_name: bazarr
     environment:
       - PUID=1000
-        - PGID=1000
-        - TZ=Australia/Perth
+      - PGID=1000
+      - TZ=Australia/Perth
     volumes:
       - bazarr_config:/config
       - media:/media
