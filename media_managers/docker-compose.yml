@@ -67,7 +67,7 @@ services:
       - media:/media
       - backup:/backup
     ports:
-      - 8998:8998
+      - 8998:8989
     pull_policy: always
     restart: unless-stopped
   
